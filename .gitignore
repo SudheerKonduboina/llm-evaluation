@@ -1,0 +1,13 @@
+# Python virtual environment
+venv/
+.venv/
+
+# Pytest cache and installed packages
+.pytest_cache/
+Lib/
+lib/
+site-packages/
+
+# Bytecode and temporary files
+__pycache__/
+*.pyc
