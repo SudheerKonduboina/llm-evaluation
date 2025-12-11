@@ -1,0 +1,16 @@
+{
+  "chat": {
+    "user_message": "What are the three main steps to setting up an AWS Lambda function with API Gateway for a Python application?",
+    "llm_response": "The three main steps are: first, write your Python code and package it with dependencies; second, create the Lambda function in the AWS console, uploading your code and configuring the handler and environment variables; and third, integrate the Lambda with API Gateway by creating a REST API, defining resources and methods, and setting the Lambda function as the integration backend."
+  },
+  "context": {
+    "context_vectors": [
+      {
+        "text": "AWS Lambda is a serverless, event-driven compute service that lets you run code for virtually any type of application or backend service without provisioning or managing servers. A standard setup involves packaging your Python code, creating the Lambda function via the console or CLI, and setting up an API Gateway endpoint to trigger it via HTTP requests."
+      },
+      {
+        "text": "Specifically, the three key steps are: 1. Code Preparation: Develop Python handler code and use a tool like 'pip install -t' to gather dependencies. 2. Lambda Configuration: Create the Lambda resource, upload the deployment package (.zip file), define the handler function (e.g., app.handler), and configure IAM permissions. 3. API Gateway Integration: Establish an API Gateway (REST or HTTP) and create a resource (e.g., /my-endpoint). Configure a method (e.g., POST) to use the Lambda function as its integration target. This provides a publicly accessible HTTP endpoint."
+      }
+    ]
+  }
+}

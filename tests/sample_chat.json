@@ -1,0 +1,4 @@
+{
+  "user_message": "What are the three main steps to setting up an AWS Lambda function with API Gateway for a Python application?",
+  "llm_response": "The three main steps are: first, write your Python code and package it with dependencies; second, create the Lambda function in the AWS console, uploading your code and configuring the handler and environment variables; and third, integrate the Lambda with API Gateway by creating a REST API, defining resources and methods, and setting the Lambda function as the integration backend."
+}
